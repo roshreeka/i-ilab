@@ -1,0 +1,157 @@
+
+/* General page styling */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f6fc;
+    color: #333333;
+    margin: 0;
+    line-height: 1.6;
+}
+
+/* Header styling */
+header {
+    background-color: #e6def5;
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    color: #49376b;
+    margin: 0 0 15px;
+}
+
+/* Navigation styling */
+nav ul {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+nav a {
+    text-decoration: none;
+    color: #49376b;
+    font-weight: bold;
+    padding: 8px 12px;
+    border-radius: 5px;
+}
+
+nav a:hover {
+    background-color: #cbb9e8;
+    color: #2e2048;
+}
+
+/* Main content styling */
+main {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+section {
+    background-color: #ffffff;
+    padding: 25px;
+    margin-bottom: 25px;
+    border: 1px solid #e0d9eb;
+    border-radius: 10px;
+}
+
+h2 {
+    color: #624b87;
+}
+
+h3 {
+    color: #49376b;
+}
+
+/* Profile image */
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    margin-top: 10px;
+}
+
+/* Project cards */
+.project-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.project-card {
+    flex: 1 1 250px;
+    background-color: #f3eef9;
+    padding: 20px;
+    margin: 5px;
+    border: 1px solid #d8cce8;
+    border-radius: 10px;
+}
+
+/* Contact form styling */
+.form-group {
+    margin-bottom: 18px;
+}
+
+label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #b9aec9;
+    border-radius: 5px;
+    font-family: Arial, sans-serif;
+}
+
+/* Focus outline for form fields */
+input:focus,
+textarea:focus {
+    outline: 2px solid #8b6db5;
+    border-color: #8b6db5;
+}
+
+/* Submit button */
+button {
+    background-color: #624b87;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #49376b;
+}
+
+/* Footer styling */
+footer {
+    background-color: #e6def5;
+    color: #49376b;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
+
+/* Responsive navigation */
+@media (max-width: 600px) {
+    nav ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    main {
+        padding: 12px;
+    }
+}

@@ -1,0 +1,4 @@
+
+1. I used article for each project because each project is a separate, independent piece of content.
+2. A CSS rule may not work because the CSS file is not linked correctly or the selector/property is incorrect.
+3. box-sizing: border-box makes the width and height include padding and border, so the element stays within the specified dimensions.
